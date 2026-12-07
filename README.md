@@ -95,4 +95,4 @@ Catatan: setiap notebook Google Colab berjalan di mesin sendiri, sehingga folder
 
 ## Tentang saya
 
-Faiz Aqila Rianto | [GitHub](https://github.com/faiz-gitignore) | 220427165+faiz-gitignore@users.noreply.github.com
+Faiz Aqila Rianto | [GitHub](https://github.com/faiz-gitignore) | [LinkedIn](https://www.linkedin.com/in/faiz-aqila4334/) | 220427165+faiz-gitignore@users.noreply.github.com
