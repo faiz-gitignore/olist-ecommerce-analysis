@@ -1,0 +1,8 @@
+# Dataset tidak di-upload ke GitHub (total ~126 MB). Unduh dari Kaggle, lihat data/README.md
+data/*.csv
+data/*.zip
+**/data/clean/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
