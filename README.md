@@ -2,7 +2,11 @@
 
 Analisis data transaksi e-commerce Brasil (Olist, Jan 2017 - Agu 2018) untuk menjawab tiga pertanyaan bisnis: **di mana penjualan terkonsentrasi, apa yang membuat pelanggan kecewa, dan pelanggan mana yang paling layak dikejar kembali.**
 
-Dikerjakan dengan Python (pandas, matplotlib) di Google Colab.
+Dikerjakan dengan Python (pandas, matplotlib) di Google Colab, dengan dashboard di Tableau Public.
+
+**[Buka dashboard interaktif di Tableau Public](https://public.tableau.com/app/profile/faiz.aqila4547/viz/OlistE-commerceDashboard_17972390456650/Penjualan)** (3 halaman: Penjualan, Kepuasan, Segmen Pelanggan)
+
+[![Halaman Kepuasan pada dashboard](images/05_dashboard_kepuasan.png)](https://public.tableau.com/app/profile/faiz.aqila4547/viz/OlistE-commerceDashboard_17972390456650/Kepuasan)
 
 ## Ringkasan temuan
 
@@ -75,6 +79,7 @@ olist-ecommerce-analysis/
 │   ├── 02_sales_performance.ipynb
 │   ├── 03_customer_satisfaction.ipynb
 │   └── 04_rfm_segmentation.ipynb
+├── dashboard/       # skrip penyiapan data untuk dashboard Tableau
 ├── data/            # lihat data/README.md (data mentah tidak di-upload)
 ├── images/          # grafik yang dipakai di README
 ├── requirements.txt

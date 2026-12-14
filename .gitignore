@@ -2,6 +2,7 @@
 data/*.csv
 data/*.zip
 **/data/clean/
+dashboard/data/
 
 # Jupyter / Python
 .ipynb_checkpoints/
