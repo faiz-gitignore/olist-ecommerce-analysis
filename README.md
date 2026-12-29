@@ -2,7 +2,7 @@
 
 Analisis data transaksi e-commerce Brasil (Olist, Jan 2017 - Agu 2018) untuk menjawab tiga pertanyaan bisnis: **di mana penjualan terkonsentrasi, apa yang membuat pelanggan kecewa, dan pelanggan mana yang paling layak dikejar kembali.**
 
-Dikerjakan dengan Python (pandas, matplotlib) di Google Colab, dengan dashboard di Tableau Public.
+Dikerjakan dengan Python (pandas, matplotlib) di Google Colab, dashboard di Tableau Public, dan angka utamanya diperiksa ulang dengan SQL ([lihat folder `sql/`](sql/)).
 
 **[Buka dashboard interaktif di Tableau Public](https://public.tableau.com/app/profile/faiz.aqila4547/viz/OlistE-commerceDashboard_17972390456650/Penjualan)** (3 halaman: Penjualan, Kepuasan, Segmen Pelanggan)
 
@@ -80,6 +80,7 @@ olist-ecommerce-analysis/
 │   ├── 03_customer_satisfaction.ipynb
 │   └── 04_rfm_segmentation.ipynb
 ├── dashboard/       # skrip penyiapan data untuk dashboard Tableau
+├── sql/             # database SQLite dan 8 query (lihat sql/README.md)
 ├── data/            # lihat data/README.md (data mentah tidak di-upload)
 ├── images/          # grafik yang dipakai di README
 ├── requirements.txt
@@ -91,6 +92,7 @@ olist-ecommerce-analysis/
 1. Jalankan notebook secara berurutan, mulai dari `01_data_cleaning.ipynb`. Notebook ini mengunduh dataset dari Kaggle lewat `kagglehub` (lihat `data/README.md`) dan menyimpan data bersih ke `data/clean/`, yang dibaca oleh notebook 02-04.
 2. Jalankan `02`, `03`, lalu `04`.
 3. Instal dependensi: `pip install -r requirements.txt`
+4. Opsional: `python sql/build_database.py` lalu `python sql/run_queries.py` untuk mengulang analisis dengan SQL.
 
 Catatan: setiap notebook Google Colab berjalan di mesin sendiri, sehingga folder `data/clean/` dari notebook 01 tidak otomatis terbaca di notebook lain. Cara paling mudah adalah menjalankan keempat notebook di Jupyter lokal. Di Colab, unggah folder `data/clean/` hasil notebook 01 ke sesi notebook yang ingin dijalankan.
 
